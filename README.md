@@ -127,8 +127,7 @@ Estes prompts foram estruturados utilizando as melhores práticas de engenharia 
     Gere um checklist estruturado de auditoria de segurança doméstica para um tutor de calopsita que pretende deixá-la voar solta pela casa. Divida o checklist por cômodos (Sala, Cozinha, Varanda) e por categorias de riscos (eletricidade, toxicologia de plantas/gases, acidentes físicos de fuga). Baseie os itens de segurança exclusivamente nos acidentes e comportamentos preventivos descritos nas fontes.
     ```
 
-##5. Conclusão
-```text
+## 5. Conclusão
    A posse responsável de uma calopsita (Nymphicus hollandicus) transcende o simples ato de alimentar e abrigar uma ave doméstica. Conforme as fontes curadas demonstram, o bem-estar e a integridade desses psitacídeos estão diretamente atrelados a uma compreensão profunda de suas necessidades biológicas, comportamentais e cognitivas. Desde o rigoroso período de 14 dias de adaptação inicial até o manejo nutricional focado em ração extrusada de alta qualidade e rituais corretos de sono, cada escolha do tutor reflete diretamente na longevidade da ave, que pode alcançar de 20 a 25 anos de vida saudável sob cuidados adequados.
 
 Portanto, este Caderno Temático cumpre o papel de ponte entre o conhecimento técnico-veterinário e a prática de manejo doméstico. Ao documentar as "cicatrizes" de engenharia de prompts e estruturar um guia seguro contra mitos populares altamente prejudiciais (como dietas baseadas apenas em sementes de girassol, o uso de espelhos ou pão), este projeto consolida uma metodologia confiável e estritamente ancorada em evidências. Oferecer a esses animais um ambiente enriquecido, seguro contra toxinas residenciais e cheio de estímulos é o único caminho para garantir que as calopsitas vivam de forma verdadeiramente feliz, ativa e integrada à rotina familiar.
